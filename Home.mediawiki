@@ -1,0 +1,153 @@
+{|
+! Week !! Dates !!  Coverage 
+|-
+| 1  ||8th May &mdash; 14th May ||
+|- 
+
+|colspan="3"| * Collect all available corpora in text format
+|-
+
+|-
+| 2  ||15th May &mdash; 21st May || 25%
+|-  
+
+|colspan="3"| * Convert/categorise lexicon
+|-
+|colspan="3"| * Add all non-inflecting words
+|-
+
+|-
+| 3  ||22nd May &mdash; 28th May || 30%
+|-  
+
+|colspan="3"| * Implement nominal inflectional morphotactics
+|-
+
+!colspan="3"| Official start
+
+|-
+| 4  ||29th May &mdash; 4th June || 55%
+|-  
+
+|colspan="3"| * Implement morphophonology
+|-
+
+|colspan="3"| [Bachelors thesis, 10-15 hours]
+
+|-
+| 5  ||5th June &mdash; 11th June || 65%
+|- 
+
+|colspan="3"| * Implement the regular intransitive paradigm
+|-
+
+|colspan="3"| [Bachelors thesis, 10-15 hours]
+
+|-
+| 6  ||12th June &mdash; 18th June || 70%
+|- 
+
+|colspan="3"| * Implement the regular intransitive paradigm
+|-
+|colspan="3"| * Implement copula stuff
+|-
+
+|-
+| 7  ||19th June &mdash; 25th June || 80%
+|- 
+!colspan="3"| Phase 1 evaluation
+|-
+| '''Deliverable:''' Full noun morphotactics + lexicon + intransitive paradigms (no incorp)
+|- .
+
+|-
+| 8  ||26th June &mdash; 2nd July || 84%
+|- 
+
+|colspan="3"| * Implement verbal derivation
+|-
+|colspan="3"| * Implement the regular transitive paradigm
+|-
+
+|-
+| 9  ||3rd July &mdash; 9th July || 86%
+|- 					
+
+|colspan="3"| * Implement the regular transitive paradigm
+|-
+
+|-
+| 10 ||10th July &mdash; 16th July || 88%
+|- 
+
+|colspan="3"| [Conference, 15-20 hours]
+|-
+|colspan="3"| * Implement the regular transitive paradigm
+|-
+
+|-
+| 11 ||17th July &mdash; 23rd July || 90%
+|- 
+!colspan="3"| Phase 2 evaluation
+|-
+|colspan="3"| '''Deliverable''': Transitive paradigms + verbal derivation
+|-
+|colspan="3"| * Implement incorporation
+|-
+
+|-
+| 12 ||24th July &mdash; 30th July || 91%
+|- 
+
+|colspan="3"| * Implement incorporation
+|-
+
+|-
+| 13 ||1st August &mdash; 6th August || 92%
+|- 
+
+|colspan="3"| * Implement incorporation
+|-
+
+|-
+| 14 ||7th August &mdash; 13th August || 93%
+|- 
+
+|colspan="3"| * Implement incorporation
+|-
+
+|-
+| 15 ||14th August &mdash; 20th August || 94%
+|- 
+
+|colspan="3"| * Implement incorporation
+|-
+
+|-
+| 16 ||21th August &mdash; 27th August || 95%
+|- 
+!colspan="3"| Final evaluation
+|-
+|colspan="3"| '''Final deliverable:''' Full analyser.
+|-
+|colspan="3"| * Evaluation 
+|-
+|colspan="3"| * Write paper
+|-
+
+|-
+| 17 ||28th August &mdash; 3rd September ||
+|- 
+
+|colspan="3"| * Write paper
+|-
+
+|-
+| 18 ||4th September &mdash; 6th September ||
+|- 
+
+|colspan="3"| * Write paper
+|-
+
+
+|}
