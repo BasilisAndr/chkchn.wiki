@@ -57,9 +57,7 @@
 |- 
 !colspan="3"| Phase 1 evaluation
 |-
-| '''Deliverable:''' Full noun morphotactics + lexicon + intransitive paradigms (no incorp)
-|- .
-
+|colspan="3"| '''Deliverable:''' Full noun morphotactics + lexicon + intransitive paradigms (no incorp)
 |-
 | 8  ||26th June &mdash; 2nd July || 84%
 |- 
