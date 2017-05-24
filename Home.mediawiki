@@ -1,19 +1,19 @@
 {|
-! Week !! Dates !!  Coverage 
+! Week !! Dates                 !!  Coverage !! Evaluation
 |-
-| 1  ||8th May &mdash; 14th May ||
+| 1  ||8th May &mdash; 14th May || &nbsp; ||'''✔'''
 |- 
 
-|colspan="3"| * Collect all available corpora in text format
+|colspan="3"| * Collect all available corpora in text format || '''✔'''
 |-
 
 |-
-| 2  ||15th May &mdash; 21st May || 25%
+| 2  ||15th May &mdash; 21st May || 25% || '''&mdash;'''
 |-  
 
-|colspan="3"| * Convert/categorise lexicon
+|colspan="3"| * Convert/categorise lexicon || '''&mdash;'''
 |-
-|colspan="3"| * Add all non-inflecting words
+|colspan="3"| * Add all non-inflecting words || '''&mdash;'''
 |-
 
 |-
