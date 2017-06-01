@@ -17,7 +17,7 @@
 |-
 
 |-
-| 3  ||22nd May &mdash; 28th May || 30%
+| 3  ||22nd May &mdash; 28th May || 30% || 0.8%
 |-  
 
 |colspan="3"| * Implement nominal inflectional morphotactics
