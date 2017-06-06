@@ -29,10 +29,10 @@
 !colspan="3"| Official start
 
 |-
-| 4  ||29th May &mdash; 4th June || 55%
+| 4  ||29th May &mdash; 4th June || 55% || 51%
 |-  
 
-|colspan="3"| * Implement morphophonology
+|colspan="3"| * Implement morphophonology || '''✕'''
 |-
 
 |colspan="3"| [Bachelors thesis, 10-15 hours]
