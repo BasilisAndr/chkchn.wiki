@@ -38,7 +38,7 @@
 |colspan="3"| [Bachelors thesis, 10-15 hours]
 
 |-
-| 5  ||5th June &mdash; 11th June || 65%
+| 5  ||5th June &mdash; 11th June || 65% || 54.7%
 |- 
 
 |colspan="3"| * Implement the regular intransitive paradigm
